@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "boneframe-docs": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."],
+      "disabled": false
+    }
+  }
+}

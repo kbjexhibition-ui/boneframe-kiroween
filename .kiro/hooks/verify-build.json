@@ -1,0 +1,12 @@
+{
+  "name": "verify-skeleton-build",
+  "description": "Automatically verify TypeScript strict types and Vite production build whenever a DomainPlugin or core shell file changes.",
+  "trigger": {
+    "type": "onSave",
+    "filePattern": "src/**/*.{ts,tsx}"
+  },
+  "action": {
+    "type": "runCommand",
+    "command": "npx tsc --noEmit && npm run build"
+  }
+}
