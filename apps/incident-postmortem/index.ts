@@ -1,4 +1,4 @@
-import type { DomainPlugin } from '../core/types';
+﻿import type { DomainPlugin } from '../../src/core/types';
 
 /**
  * 파생 앱 ②: Incident Postmortem (DevOps / SRE 장애 로그 분석 & RCA 타임라인 생성기)
@@ -89,3 +89,4 @@ export const incidentPostmortemPlugin: DomainPlugin = {
     ];
   },
 };
+

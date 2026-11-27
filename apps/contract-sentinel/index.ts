@@ -1,4 +1,4 @@
-import type { DomainPlugin } from '../core/types';
+﻿import type { DomainPlugin } from '../../src/core/types';
 
 /**
  * 파생 앱 ①: Contract Sentinel (스타트업 법무 계약서 독소조항 자동 감지기)
@@ -101,3 +101,4 @@ Any alleged breach must be cured within 7 days of email notification.`,
     ];
   },
 };
+
